@@ -18,6 +18,8 @@ RewriteRule ^yarrrml/spec/(.*)$ https://kg-construct.github.io/yarrrml/spec/docs
 RewriteRule ^yarrrml/spec$ https://kg-construct.github.io/yarrrml/spec/docs/ [R=302,L]
 RewriteRule ^yarrrml/test-cases/(.*)$ https://kg-construct.github.io/yarrrml/test-cases/docs/$1 [R=302,L]
 RewriteRule ^yarrrml/test-cases$ https://kg-construct.github.io/yarrrml/test-cases/docs/ [R=302,L]
+RewriteRule ^yarrrml/schema/(.*)$ https://kg-construct.github.io/yarrrml/schema/$1 [R=302,L]
+RewriteRule ^yarrrml/schema$ https://kg-construct.github.io/yarrrml/schema [R=302,L]
 RewriteRule ^survey/(.*) https://kg-construct.github.io/survey-website/$1 [R=302,L]
 RewriteRule ^survey$ https://kg-construct.github.io/survey-website [R=302,L]
 RewriteRule ^tpac/(.*) https://kg-construct.github.io/tpac-web/$1 [R=302,L]
