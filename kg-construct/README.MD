@@ -17,7 +17,7 @@ Survey:
 KROWN:
 * https://w3id.org/kg-construct/KROWN
 
-W3C-Chater
+W3C-Charter
 * https://w3id.org/kg-construct/rml-wg-charter
 
 YARRRML
